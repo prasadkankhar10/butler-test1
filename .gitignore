@@ -1,0 +1,21 @@
+# API Keys & Secrets
+config/api_keys.json
+.env
+
+# Memory & Databases
+memory/chroma_db/
+memory/knowledge_graph.db
+memory/long_term.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+
+# OS
+.DS_Store
+Thumbs.db
